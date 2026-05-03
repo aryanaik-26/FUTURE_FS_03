@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Brew Café – Freshly Brewed, Made with Passion</title>
+  <meta name="description" content="Urban Brew Café is a cozy coffee shop in Mangalore offering espresso, cappuccino, cold coffee, and snacks in a warm, welcoming atmosphere." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Urban Brew</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Visit Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <img
+      src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600&q=80"
+      alt="Cozy café with warm lighting"
+      class="hero-img"
+    />
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to Urban Brew Café</p>
+      <h1 class="hero-title">
+        Freshly brewed coffee,<br />
+        <em>made with passion.</em>
+      </h1>
+      <p class="hero-sub">Every cup tells a story — come write yours with us.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary" id="hero-menu-btn">Explore Menu</a>
+        <a href="#about" class="btn btn-outline" id="hero-about-btn">Our Story</a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><span>🌿</span> Ethically Sourced</div>
+        <div class="badge"><span>♨️</span> Freshly Roasted</div>
+        <div class="badge"><span>❤️</span> Made with Love</div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-image-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80"
+          alt="Barista crafting coffee"
+          class="about-img"
+        />
+        <div class="about-card">
+          <span class="about-card-num">10+</span>
+          <span class="about-card-label">Years of Brewing</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">About Us</h2>
+        <p class="about-text">
+          Urban Brew Café is a cozy space for coffee lovers — a place where every sip feels like a warm hug. Nestled in the heart of Mangalore, we craft each cup with carefully selected beans, expert technique, and an unwavering love for the art of coffee.
+        </p>
+        <p class="about-text">
+          Whether you're catching up with a friend, diving into a good book, or just need that perfect morning pick-me-up, Urban Brew is your second home. Our friendly team is passionate about delivering not just great coffee, but a memorable experience every single visit.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">200+</span>
+            <span class="stat-label">Happy Guests Daily</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">5★</span>
+            <span class="stat-label">Avg. Rating</span>
+          </div>
+        </div>
+        <a href="#menu" class="btn btn-primary" id="about-menu-btn">See Our Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <p class="section-eyebrow center">Crafted For You</p>
+      <h2 class="section-title center">Our Menu</h2>
+      <p class="section-sub center">From bold espressos to refreshing cold brews — there's something for every craving.</p>
+
+      <div class="menu-tabs" id="menu-tabs">
+        <button class="tab-btn active" data-tab="coffee" id="tab-coffee">☕ Coffee</button>
+        <button class="tab-btn" data-tab="snacks" id="tab-snacks">🥪 Snacks</button>
+      </div>
+
+      <div class="menu-grid" id="coffee-tab">
+        <div class="menu-card" id="item-espresso">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80" alt="Espresso" />
+            <span class="menu-badge">Popular</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Espresso</h3>
+            <p>Rich, bold, and full-bodied — the purest expression of coffee. A concentrated shot of perfection.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹120</span>
+              <button class="add-btn" aria-label="Add Espresso">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" id="item-cappuccino">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80" alt="Cappuccino" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Cappuccino</h3>
+            <p>Velvety steamed milk meets a robust espresso shot, crowned with silky microfoam and latte art.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹160</span>
+              <button class="add-btn" aria-label="Add Cappuccino">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" id="item-cold-coffee">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Cold Coffee" />
+            <span class="menu-badge new">New</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Cold Coffee</h3>
+            <p>Chilled, creamy, and refreshingly smooth — our cold coffee blend is the perfect summer treat.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹180</span>
+              <button class="add-btn" aria-label="Add Cold Coffee">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" id="item-latte">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&q=80" alt="Café Latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Café Latte</h3>
+            <p>A gentle, milky companion for those who love smooth and mild coffee with a touch of sweetness.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹150</span>
+              <button class="add-btn" aria-label="Add Latte">+ Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-grid hidden" id="snacks-tab">
+        <div class="menu-card" id="item-sandwich">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&q=80" alt="Sandwich" />
+            <span class="menu-badge">Chef's Pick</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Grilled Sandwich</h3>
+            <p>Stuffed with fresh veggies, melted cheese, and a secret herb spread — toasted to golden perfection.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹140</span>
+              <button class="add-btn" aria-label="Add Sandwich">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" id="item-croissant">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80" alt="Croissant" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Butter Croissant</h3>
+            <p>Flaky, buttery layers baked fresh every morning. Best paired with your favorite hot brew.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹110</span>
+              <button class="add-btn" aria-label="Add Croissant">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" id="item-brownie">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=80" alt="Chocolate Brownie" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Chocolate Brownie</h3>
+            <p>Dense, fudgy, and irresistibly chocolatey — our signature brownie is the perfect sweet companion.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹130</span>
+              <button class="add-btn" aria-label="Add Brownie">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" id="item-muffin">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400&q=80" alt="Blueberry Muffin" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Blueberry Muffin</h3>
+            <p>Soft, moist muffin bursting with fresh blueberries — a delightful bite in every piece.</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹100</span>
+              <button class="add-btn" aria-label="Add Muffin">+ Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <p class="section-eyebrow center">Visual Stories</p>
+      <h2 class="section-title center">Gallery</h2>
+      <p class="section-sub center">A glimpse into the warmth and soul of Urban Brew Café.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall" id="gallery-1">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Café ambiance" />
+        <div class="gallery-overlay"><span>Ambiance</span></div>
+      </div>
+      <div class="gallery-item" id="gallery-2">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80" alt="Espresso shot" />
+        <div class="gallery-overlay"><span>Espresso Art</span></div>
+      </div>
+      <div class="gallery-item" id="gallery-3">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80" alt="Latte art" />
+        <div class="gallery-overlay"><span>Latte Art</span></div>
+      </div>
+      <div class="gallery-item wide" id="gallery-4">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80" alt="Cozy café seating" />
+        <div class="gallery-overlay"><span>Cozy Corners</span></div>
+      </div>
+      <div class="gallery-item" id="gallery-5">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80" alt="Coffee beans" />
+        <div class="gallery-overlay"><span>Premium Beans</span></div>
+      </div>
+      <div class="gallery-item" id="gallery-6">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&q=80" alt="Barista at work" />
+        <div class="gallery-overlay"><span>Our Team</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Visit Us</h2>
+        <p class="contact-desc">We'd love to have you! Drop by for a cup, or reach out — we're always here for a warm conversation.</p>
+
+        <div class="info-items">
+          <div class="info-item" id="info-location">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p>Urban Brew Café, MG Road,<br />Mangalore, Karnataka – 575001</p>
+            </div>
+          </div>
+          <div class="info-item" id="info-phone">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+            </div>
+          </div>
+          <div class="info-item" id="info-hours">
+            <div class="info-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon – Sat: 7:00 AM – 9:00 PM<br />Sunday: 8:00 AM – 7:00 PM</p>
+            </div>
+          </div>
+          <div class="info-item" id="info-email">
+            <div class="info-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:hello@urbanbrewcafe.in">hello@urbanbrewcafe.in</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-btn" id="social-instagram" aria-label="Instagram">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-btn" id="social-facebook" aria-label="Facebook">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="social-btn" id="social-twitter" aria-label="Twitter">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submit-btn">Send Message ✉️</button>
+          <div class="form-success hidden" id="form-success">
+            ✅ Thank you! We'll get back to you shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Urban Brew Café</span>
+        <p>Freshly brewed, made with passion.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2024 Urban Brew Café, Mangalore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
